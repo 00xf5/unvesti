@@ -1,0 +1,6 @@
+{
+  "name": "Crestview University",
+  "description": "The official digital gateway and comprehensive portal for Crestview University, featuring academic programs, admissions, faculty directory, campus life, research, and student services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
